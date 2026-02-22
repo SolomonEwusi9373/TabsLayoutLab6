@@ -2,14 +2,14 @@
 ### Student ID: N01659373
 ### Section: OCB
 
-## 📱 Android Lab 6: Tabs with ViewPager2
+## Android Lab 6: Tabs with ViewPager2
 
 This project is part of **Android Lab 6** for the **Mobile App Development** course.  
 The app demonstrates the implementation of **tab navigation** using **ViewPager2** and **Fragments**.
 
 ---
 
-## 🎯 Project Purpose
+## Project Purpose
 
 The goal of this app is to build an Android application with the following features:
 
@@ -21,7 +21,7 @@ The goal of this app is to build an Android application with the following featu
 
 ---
 
-## ⚙️ App Features
+##  App Features
 
 - Two tabs: **Tab 1 (LeftSo)** and **Tab 2 (RightEw)**
 - Color selection on Tab 1 with Toast
@@ -33,12 +33,12 @@ The goal of this app is to build an Android application with the following featu
 ---
 
 ## 🔗 GitHub Repository
-
-👉 https://github.com/SolomonEwusi9373/TabsLayoutLab6
+ 
+https://github.com/SolomonEwusi9373/TabsLayoutLab6
 
 ---
 
-## 🖼️ Screenshots
+##  Screenshots
 
 ### Tab 1
 ![Tab 1](screenshots/tab1.png)
