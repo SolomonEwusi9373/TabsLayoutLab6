@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Name: Solomon Ewusi
+Student ID: N01659373
+-->
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- TabLayout for navigation between fragments -->
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/solTabLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:tabSelectedTextColor="@color/black"
+        app:tabSelectedTextAppearance="@style/TabLayoutTextStyle"
+        app:tabIndicatorColor="@color/tabIndicatorColor"
+        app:tabIndicatorFullWidth="true"
+        style="@style/TabLayoutTextStyle"
+        app:tabBackground="@drawable/tab_background_selector"
+        android:layout_alignParentTop="true"/>
+
+    <!-- ViewPager2 for handling fragment navigation -->
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/solViewPager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/solTabLayout" />
+
+    <!-- Fragment Container for replacing fragments -->
+    <FrameLayout
+        android:id="@+id/fragment_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/solTabLayout" />
+
+</RelativeLayout>

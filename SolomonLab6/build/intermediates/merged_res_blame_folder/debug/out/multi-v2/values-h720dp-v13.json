@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "john.smith.tabslayout.app-mergeDebugResources-30:/values-h720dp-v13/values-h720dp-v13.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\n01659373\\.gradle\\caches\\transforms-3\\09ec7ecf6685e5a7752683ad23ed161b\\transformed\\appcompat-1.7.1\\res\\values-h720dp-v13\\values-h720dp-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "66",
+                        "endOffsets": "117"
+                    }
+                }
+            ]
+        }
+    ]
+}

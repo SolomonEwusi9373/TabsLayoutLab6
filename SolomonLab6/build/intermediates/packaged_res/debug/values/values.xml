@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="blue">#0000FF</color>
+    <color name="colorAccent">#FF4081</color>
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="dark_blue">#00008B</color>
+    <color name="dark_gray">#808080</color>
+    <color name="dark_green">#006400</color>
+    <color name="gray">#D3D3D3</color>
+    <color name="green">#008000</color>
+    <color name="light_gray">#F5F5F5</color>
+    <color name="red">#FF0000</color>
+    <color name="tabIndicatorColor">#FF0000</color>
+    <color name="tabTextActiveColor">#FFFFFF</color>
+    <color name="tabTextInactiveColor">#808080</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="yellow">#FFFF00</color>
+    <string name="app_name">Tabs Layout Lab 6</string>
+    <string name="color_green">Green</string>
+    <string name="color_other">Other</string>
+    <string name="color_red">Red</string>
+    <string name="color_selected">Selected Color: </string>
+    <string name="color_yellow">Yellow</string>
+    <string name="fragment_1_title">Fragment 1</string>
+    <string name="fragment_2_title">Fragment 2</string>
+    <string name="no_data">NO DATA</string>
+    <string name="no_sports_selected">NO SPORTS</string>
+    <string name="ok_button">OK</string>
+    <string name="select_your_color">Select Your Color:</string>
+    <string name="selected_color">Selected Color:</string>
+    <string name="selected_sports">Selected Sports:</string>
+    <string name="sport_baseball">Baseball</string>
+    <string name="sport_basketball">Basketball</string>
+    <string name="sport_button">SPORT</string>
+    <string name="sport_hockey">Hockey</string>
+    <string name="sports_selection">Selected Sports</string>
+    <string name="submit_button">Submit</string>
+    <string name="tab_1">Tab 1</string>
+    <string name="tab_2">Tab 2</string>
+    <string name="welcome_message">Welcome to My App</string>
+    <string name="your_full_name">SOLOMON EWUSI</string>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+    <style name="Base.Theme.TabsLayout" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        
+    </style>
+    <style name="TabLayoutTextStyle" parent="TextAppearance.Design.Tab">
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Theme.TabsLayout" parent="Base.Theme.TabsLayout"/>
+</resources>
