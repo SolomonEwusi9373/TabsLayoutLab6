@@ -23,7 +23,7 @@ The goal of this app is to build an Android application with the following featu
 
 ## ⚙️ App Features
 
-- Two tabs: **Tab 1 (LeftSo)** and **Tab 2 (RightSi)**
+- Two tabs: **Tab 1 (LeftSo)** and **Tab 2 (RightEw)**
 - Color selection on Tab 1 with Toast
 - Data passed to Tab 2 and displayed with matching text color
 - Sport selection on Tab 2 with AlertDialog
@@ -48,7 +48,6 @@ The goal of this app is to build an Android application with the following featu
 
 ---
 
-## 🚀 Installation Guide
-
+## How to Run
 ```bash
 git clone https://github.com/SolomonEwusi9373/TabsLayoutLab6.git
