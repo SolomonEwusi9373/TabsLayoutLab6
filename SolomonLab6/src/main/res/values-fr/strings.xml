@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Name: Solomon Ewusi
+    Student ID: N01659373
+    French Translations
+-->
+
+<resources>
+    <!-- App & Tabs -->
+    <string name="app_name">Disposition des onglets Lab 6</string>
+    <string name="tab_1">Onglet 1</string>
+    <string name="tab_2">Onglet 2</string>
+
+    <!-- General Messages -->
+    <string name="welcome_message">Bienvenue dans mon application</string>
+    <string name="submit_button">Soumettre</string>
+
+    <!-- Fragment Titles -->
+    <string name="fragment_1_title">Fragment 1</string>
+    <string name="fragment_2_title">Fragment 2</string>
+
+    <!-- Color Selection -->
+    <string name="select_your_color">Sélectionnez votre couleur :</string>
+    <string name="color_green">Vert</string>
+    <string name="color_yellow">Jaune</string>
+    <string name="color_red">Rouge</string>
+    <string name="color_other">Autre</string>
+    <string name="color_selected">Couleur sélectionnée :</string>
+    <string name="your_full_name">Votre Nom Complet</string>
+    <string name="selected_color">Couleur sélectionnée :</string>
+    <string name="no_data">AUCUNE DONNÉE</string>
+
+    <!-- Sports Checkboxes -->
+    <string name="sport_hockey">Hockey</string>
+    <string name="sport_basketball">Basket-ball</string>
+    <string name="sport_baseball">Base-ball</string>
+
+    <!-- Sport Button -->
+    <string name="sport_button">SPORT</string>
+
+    <!-- AlertDialog Messages -->
+    <string name="sports_selection">Sélection des sports</string>
+    <string name="no_sports_selected">Aucun sport sélectionné</string>
+    <string name="selected_sports">Sports sélectionnés :</string>
+    <string name="ok_button">OK</string>
+
+</resources>
